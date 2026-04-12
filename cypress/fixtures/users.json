@@ -1,0 +1,40 @@
+{
+  "validUser": {
+    "firstName": "Test",
+    "lastName": "Automation",
+    "email": "test.automation@example.com",
+    "password": "Test1234!"
+  },
+  "multiUsers": [
+    {
+      "firstName": "Alice",
+      "lastName": "Johnson",
+      "email": "alice.johnson.auto1@example.com",
+      "password": "Alice1234!"
+    },
+    {
+      "firstName": "Bob",
+      "lastName": "Smith",
+      "email": "bob.smith.auto2@example.com",
+      "password": "Bob1234!"
+    },
+    {
+      "firstName": "Carol",
+      "lastName": "Williams",
+      "email": "carol.williams.auto3@example.com",
+      "password": "Carol1234!"
+    },
+    {
+      "firstName": "David",
+      "lastName": "Brown",
+      "email": "david.brown.auto4@example.com",
+      "password": "David1234!"
+    },
+    {
+      "firstName": "Eve",
+      "lastName": "Davis",
+      "email": "eve.davis.auto5@example.com",
+      "password": "Eve1234!"
+    }
+  ]
+}

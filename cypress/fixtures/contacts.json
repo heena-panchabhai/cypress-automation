@@ -1,0 +1,23 @@
+{
+  "newContact": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "birthdate": "1990-01-15",
+    "email": "john.doe@example.com",
+    "phone": "8005551234",
+    "street1": "123 Main St",
+    "street2": "Apt 4B",
+    "city": "Anytown",
+    "stateProvince": "CA",
+    "postalCode": "12345",
+    "country": "USA"
+  },
+  "updatedAddress": {
+    "street1": "456 Oak Avenue",
+    "street2": "Suite 200",
+    "city": "Springfield",
+    "stateProvince": "IL",
+    "postalCode": "62701",
+    "country": "USA"
+  }
+}

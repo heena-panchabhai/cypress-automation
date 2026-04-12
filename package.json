@@ -1,0 +1,29 @@
+{
+  "name": "cypress-automation-suite",
+  "version": "1.0.0",
+  "description": "Cypress E2E and API automation suite for Contact List App and PokeAPI",
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.1.0"
+  },
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:firefox": "cypress run --browser firefox",
+    "cy:run:task1": "cypress run --spec 'cypress/e2e/task1/**/*.cy.js'",
+    "cy:run:task2": "cypress run --spec 'cypress/e2e/task2/**/*.cy.js'",
+    "cy:run:task1:chrome": "cypress run --browser chrome --spec 'cypress/e2e/task1/**/*.cy.js'",
+    "cy:run:task1:firefox": "cypress run --browser firefox --spec 'cypress/e2e/task1/**/*.cy.js'",
+    "cy:run:all:desktop:chrome": "cypress run --browser chrome --env viewport=desktop",
+    "cy:run:all:mobile:chrome": "cypress run --browser chrome --env viewport=mobile",
+    "cy:run:all:desktop:firefox": "cypress run --browser firefox --env viewport=desktop",
+    "cy:run:all:mobile:firefox": "cypress run --browser firefox --env viewport=mobile"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^8.3.1",
+    "cypress": "^15.13.1",
+    "cypress-mochawesome-reporter": "^3.8.2"
+  }
+}

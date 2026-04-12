@@ -1,0 +1,527 @@
+
+> cypress-automation-suite@1.0.0 cy:run
+> cypress run
+
+
+Warning: The allowCypressEnv configuration option is enabled. This allows any browser code to read values from Cypress.env(). This is insecure and will be removed in a future major version.
+
+1. Replace Cypress.env() calls with cy.env() (for sensitive values) or Cypress.expose() (for public configuration)
+2. Set allowCypressEnv: false in your Cypress configuration to disable Cypress.env()
+
+Learn more: https://on.cypress.io/cypress-env-migration
+
+Warning: We failed to trash the existing run results.
+
+This error will not affect or change the exit code.
+
+Error: Command failed: C:\Users\vikas\AppData\Local\Cypress\Cache\15.13.1\Cypress\resources\app\node_modules\trash\lib\windows-trash.exe c:\Repos\cypress-automation\cypress\screenshots\task1
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at ChildProcess.exithandler (node:child_process:417:12)
+    at ChildProcess.emit (node:events:519:28)
+    at maybeClose (node:internal/child_process:1101:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:304:5)
+Warning: We failed to remove old browser profiles from previous runs.
+
+This error will not affect or change the exit code.
+
+Error: EBUSY: resource busy or locked, unlink 'C:\Users\vikas\AppData\Roaming\Cypress\cy\production\browsers\chrome-stable\run-3780\first_party_sets.db'
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        15.13.1                                                                        │
+  │ Browser:        Electron 138 (headless)                                                        │
+  │ Node Version:   v24.14.1 (C:\Program Files\nodejs\node.exe)                                    │
+  │ Specs:          8 found (task1/01-signup.cy.js, task1/02-login.cy.js, task1/03-multi-user.cy.j │
+  │                 s, task1/04-edit-contact.cy.js, task1/05-delete-contact.cy.js, task1/06-return │
+  │                 -to-list.cy.js, task2/01-pokemon-list.cy.js, task2/02-pokemon-details.cy.js)   │
+  │ Searched:       cypress/e2e/**/*.cy.js                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+Remove output folder c:\Repos\cypress-automation\cypress\reports\html
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  task1/01-signup.cy.js                                                           (1 of 8)
+
+
+  Sign Up
+    Successful Registration
+      √ should register a new user and redirect to Contact List
+      √ should allow the newly registered user to log in immediately (5416ms)
+    Form Validation
+      √ should show an error when first name is missing
+      √ should show an error when last name is missing
+      1) should show an error when email is missing
+      √ should show an error when password is missing
+      √ should show an error for an already-registered email (6419ms)
+    Navigation
+      √ should navigate to Login page when Cancel is clicked
+      √ should reach Sign Up page from the Login page sign-up link
+
+
+  8 passing (50s)
+  1 failing
+
+  1) Sign Up
+       Form Validation
+         should show an error when email is missing:
+     AssertionError: Timed out retrying after 10000ms: expected '<span#error>' to contain 'required'
+      at SignUpPage.assertErrorVisible (webpack://cypress-automation-suite/./cypress/support/page-objects/SignUpPage.js:61:43)
+      at Context.eval (webpack://cypress-automation-suite/./cypress/e2e/task1/01-signup.cy.js:70:17)
+
+
+
+[mochawesome] Report JSON saved to c:\Repos\cypress-automation\cypress\reports\html\.jsons\mochawesome.json
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        9                                                                                │
+  │ Passing:      8                                                                                │
+  │ Failing:      1                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  2                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     49 seconds                                                                       │
+  │ Spec Ran:     task1/01-signup.cy.js                                                            │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  c:\Repos\cypress-automation\cypress\screenshots\task1\01-signup.cy.js\Sign Up --     (1280x720)
+      Form Validation -- should show an error when email is missing (failed) (3).png                
+  -  c:\Repos\cypress-automation\cypress\screenshots\task1\01-signup.cy.js\Sign Up --     (1280x720)
+      Form Validation -- should show an error when email is missing (failed) (attempt               
+      2) (3).png                                                                                    
+
+
+  (Video)
+
+  -  Video output: c:\Repos\cypress-automation\cypress\videos\task1\01-signup.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  task1/02-login.cy.js                                                            (2 of 8)
+
+
+  Login
+    Successful Login
+      √ should login with valid credentials and show Contact List (6425ms)
+      √ should persist the session across a page reload
+    Failed Login
+      √ should show error for incorrect password
+      √ should show error for non-existent email
+      √ should show error when email is empty
+      √ should show error when password is empty
+      √ should show error for an invalid email format
+    Logout Flow
+      √ should logout and redirect to Login page
+      1) should not allow accessing contact list after logout
+
+
+  8 passing (48s)
+  1 failing
+
+  1) Login
+       Logout Flow
+         should not allow accessing contact list after logout:
+
+      Timed out retrying after 10000ms
+      + expected - actual
+
+      -'https://thinking-tester-contact-list.herokuapp.com/contactList'
+      +'https://thinking-tester-contact-list.herokuapp.com/'
+      
+      at Context.eval (webpack://cypress-automation-suite/./cypress/e2e/task1/02-login.cy.js:84:15)
+
+
+
+[mochawesome] Report JSON saved to c:\Repos\cypress-automation\cypress\reports\html\.jsons\mochawesome_001.json
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        9                                                                                │
+  │ Passing:      8                                                                                │
+  │ Failing:      1                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  2                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     47 seconds                                                                       │
+  │ Spec Ran:     task1/02-login.cy.js                                                             │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  c:\Repos\cypress-automation\cypress\screenshots\task1\02-login.cy.js\Login -- Lo     (1280x720)
+     gout Flow -- should not allow accessing contact list after logout (failed) (2).p               
+     ng                                                                                             
+  -  c:\Repos\cypress-automation\cypress\screenshots\task1\02-login.cy.js\Login -- Lo     (1280x720)
+     gout Flow -- should not allow accessing contact list after logout (failed) (atte               
+     mpt 2) (1).png                                                                                 
+
+
+  (Video)
+
+  -  Video output: c:\Repos\cypress-automation\cypress\videos\task1\02-login.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  task1/03-multi-user.cy.js                                                       (3 of 8)
+
+
+  Multi-User: Register 5 Users and Login With Each
+    Registration Phase – Sign up all 5 users
+      √ [User 1] should register Alice Anderson successfully
+      √ [User 2] should register Bob Baker successfully
+      √ [User 3] should register Carol Clarke successfully
+      √ [User 4] should register David Dawson successfully
+      √ [User 5] should register Eve Evans successfully
+    Login Phase – Verify each registered user can log in
+      √ [User 1] should login as Alice Anderson
+      √ [User 2] should login as Bob Baker
+      √ [User 3] should login as Carol Clarke
+      √ [User 4] should login as David Dawson
+      √ [User 5] should login as Eve Evans
+    Security: user credentials should not be interchangeable
+      √ should reject User 1's password when used with User 2's email
+
+
+  11 passing (33s)
+
+[mochawesome] Report JSON saved to c:\Repos\cypress-automation\cypress\reports\html\.jsons\mochawesome_002.json
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        11                                                                               │
+  │ Passing:      11                                                                               │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     33 seconds                                                                       │
+  │ Spec Ran:     task1/03-multi-user.cy.js                                                        │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Video)
+
+  -  Video output: c:\Repos\cypress-automation\cypress\videos\task1\03-multi-user.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  task1/04-edit-contact.cy.js                                                     (4 of 8)
+
+
+  Edit Contact – Address Details
+    Successful Address Edit
+      √ should open the edit form and update all address fields (8086ms)
+      √ should persist the edited address after navigating back and reopening (5311ms)
+    Edit Form – Cancel Behaviour
+      √ should NOT save changes when Cancel is clicked
+    Non-address fields stay intact after address edit
+      √ should not alter firstName, lastName, or email after address update
+
+
+  4 passing (20s)
+
+[mochawesome] Report JSON saved to c:\Repos\cypress-automation\cypress\reports\html\.jsons\mochawesome_003.json
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        4                                                                                │
+  │ Passing:      4                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     20 seconds                                                                       │
+  │ Spec Ran:     task1/04-edit-contact.cy.js                                                      │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Video)
+
+  -  Video output: c:\Repos\cypress-automation\cypress\videos\task1\04-edit-contact.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  task1/05-delete-contact.cy.js                                                   (5 of 8)
+
+
+  Delete Contact
+    Successful Deletion
+      √ should delete a contact and remove it from the list (5401ms)
+      √ should redirect to Contact List after deletion
+    Deletion Cancelled
+      √ should NOT delete contact when the confirm dialog is dismissed
+    Bulk Deletion Scenario
+      √ should handle deleting all contacts one by one
+
+
+  4 passing (13s)
+
+[mochawesome] Report JSON saved to c:\Repos\cypress-automation\cypress\reports\html\.jsons\mochawesome_004.json
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        4                                                                                │
+  │ Passing:      4                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     13 seconds                                                                       │
+  │ Spec Ran:     task1/05-delete-contact.cy.js                                                    │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Video)
+
+  -  Video output: c:\Repos\cypress-automation\cypress\videos\task1\05-delete-contact.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  task1/06-return-to-list.cy.js                                                   (6 of 8)
+
+
+  Return to Contact List
+    From Contact Details Page
+      √ should return to Contact List via the Return button (5361ms)
+      √ should show the same contact in the list after returning
+    From Add Contact Page
+      √ should return to Contact List when Cancel is clicked on Add Contact
+    After Edit – Return Flow
+      √ should return to Contact List after editing and using Return button
+    List Integrity After Multiple Navigations
+      √ should maintain list count after navigating in and out multiple times
+
+
+  5 passing (15s)
+
+[mochawesome] Report JSON saved to c:\Repos\cypress-automation\cypress\reports\html\.jsons\mochawesome_005.json
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        5                                                                                │
+  │ Passing:      5                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     14 seconds                                                                       │
+  │ Spec Ran:     task1/06-return-to-list.cy.js                                                    │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Video)
+
+  -  Video output: c:\Repos\cypress-automation\cypress\videos\task1\06-return-to-list.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  task2/01-pokemon-list.cy.js                                                     (7 of 8)
+
+
+  PokeAPI – Pokémon List | GET /pokemon
+    Response Contract
+      √ should return HTTP 200
+      √ should return JSON content-type
+      √ should include all required top-level fields
+    Default Pagination
+      √ should return exactly 20 results by default
+      √ should return a total count greater than 1000
+      √ should provide a next page URL
+      √ should have null previous on the first page
+    Result Item Schema
+      √ each result should have a name and a url
+      √ the first result should be bulbasaur
+      √ each result URL should point to a unique numeric ID
+    Custom Pagination Parameters
+      √ should respect the limit query parameter
+      √ should respect the offset query parameter
+      √ should return a previous page link when offset > 0
+      √ should return empty results for an offset beyond total count
+    Edge Cases
+      √ should return 200 for limit=1
+      √ should handle limit=100 and return 100 results
+
+
+  16 passing (2s)
+
+[mochawesome] Report JSON saved to c:\Repos\cypress-automation\cypress\reports\html\.jsons\mochawesome_006.json
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        16                                                                               │
+  │ Passing:      16                                                                               │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     1 second                                                                         │
+  │ Spec Ran:     task2/01-pokemon-list.cy.js                                                      │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Video)
+
+  -  Video output: c:\Repos\cypress-automation\cypress\videos\task2\01-pokemon-list.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  task2/02-pokemon-details.cy.js                                                  (8 of 8)
+
+
+  PokeAPI – Pokémon Details | GET /pokemon/{id}
+    Pokémon ID: 1 (bulbasaur)
+      √ should return HTTP 200
+      √ should return JSON content-type
+      √ should conform to the full Pokémon schema
+      √ should have id = 1
+      √ should have name = "bulbasaur"
+      √ should have base_experience = 64
+      √ should have height = 7
+      √ should have weight = 69
+      √ should have primary type "grass"
+      √ should have secondary type "poison"
+      √ should have HP base stat of 45
+      √ should have exactly 6 stats
+      √ should have a front_default sprite URL
+      √ should have at least one move
+      √ should have at least one ability
+      √ should include a species reference matching its name
+    Pokémon ID: 25 (pikachu)
+      √ should return HTTP 200
+      √ should return JSON content-type
+      √ should conform to the full Pokémon schema
+      √ should have id = 25
+      √ should have name = "pikachu"
+      √ should have base_experience = 112
+      √ should have height = 4
+      √ should have weight = 60
+      √ should have primary type "electric"
+      √ should be a single-type Pokémon
+      √ should have HP base stat of 35
+      √ should have exactly 6 stats
+      √ should have a front_default sprite URL
+      √ should have at least one move
+      √ should have at least one ability
+      √ should include a species reference matching its name
+    Pokémon ID: 15 (beedrill)
+      √ should return HTTP 200
+      √ should return JSON content-type
+      √ should conform to the full Pokémon schema
+      √ should have id = 15
+      √ should have name = "beedrill"
+      √ should have base_experience = 178
+      √ should have height = 10
+      √ should have weight = 295
+      √ should have primary type "bug"
+      √ should have secondary type "poison"
+      √ should have HP base stat of 65
+      √ should have exactly 6 stats
+      √ should have a front_default sprite URL
+      √ should have at least one move
+      √ should have at least one ability
+      √ should include a species reference matching its name
+    Cross-ID Data Consistency
+      √ should return distinct names for IDs 1, 25, and 15
+      √ should return matching data whether queried by ID or by name
+      √ each pokémon URL in the list response should resolve to the correct detail
+    Error Handling
+      √ should return 404 for a non-existent ID
+      √ should return 404 for a non-existent name
+      √ should return a meaningful error body for invalid ID
+
+
+  54 passing (5s)
+
+[mochawesome] Report JSON saved to c:\Repos\cypress-automation\cypress\reports\html\.jsons\mochawesome_007.json
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        54                                                                               │
+  │ Passing:      54                                                                               │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     4 seconds                                                                        │
+  │ Spec Ran:     task2/02-pokemon-details.cy.js                                                   │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Video)
+
+  -  Video output: c:\Repos\cypress-automation\cypress\videos\task2\02-pokemon-details.cy.js.mp4
+
+Start generate report process
+Read and merge jsons from "c:\Repos\cypress-automation\cypress\reports\html\.jsons"
+Copy media folder from "c:\Repos\cypress-automation\cypress\videos" to "c:\Repos\cypress-automation\cypress\reports\html\videos"
+Enhance report
+Create HTML report
+HTML report successfully created!
+c:\Repos\cypress-automation\cypress\reports\html\index.html
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ×  task1/01-signup.cy.js                    00:49        9        8        1        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ×  task1/02-login.cy.js                     00:47        9        8        1        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  task1/03-multi-user.cy.js                00:33       11       11        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  task1/04-edit-contact.cy.js              00:20        4        4        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  task1/05-delete-contact.cy.js            00:13        4        4        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  task1/06-return-to-list.cy.js            00:14        5        5        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  task2/01-pokemon-list.cy.js              00:01       16       16        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ √  task2/02-pokemon-details.cy.js           00:04       54       54        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ×  2 of 8 failed (25%)                      03:05      112      110        2        -        -  
+

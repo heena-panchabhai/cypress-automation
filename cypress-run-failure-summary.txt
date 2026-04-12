@@ -1,0 +1,136 @@
+﻿  C:\Repos\cypress-automation\cypress-run-output.txt:16:
+  C:\Repos\cypress-automation\cypress-run-output.txt:17:Error: Command failed: C:\Users\vikas\AppData\Local\Cypress\Cache\15.13.1\Cypress\resources\app\node_modules\trash\lib\windows-trash.exe C:\Repos\cypress-automation\cypress\screenshots\task1
+  C:\Repos\cypress-automation\cypress-run-output.txt:18:
+> C:\Repos\cypress-automation\cypress-run-output.txt:19:    at genericNodeError (node:internal/errors:983:15)
+> C:\Repos\cypress-automation\cypress-run-output.txt:20:    at wrappedFn (node:internal/errors:537:14)
+> C:\Repos\cypress-automation\cypress-run-output.txt:21:    at ChildProcess.exithandler (node:child_process:417:12)
+  C:\Repos\cypress-automation\cypress-run-output.txt:22:    at ChildProcess.emit (node:events:519:28)
+  C:\Repos\cypress-automation\cypress-run-output.txt:23:    at maybeClose (node:internal/child_process:1101:16)
+> C:\Repos\cypress-automation\cypress-run-output.txt:24:    at ChildProcess._handle.onexit (node:internal/child_process:304:5)
+  C:\Repos\cypress-automation\cypress-run-output.txt:25:Warning: We failed to remove old browser profiles from previous runs.
+  C:\Repos\cypress-automation\cypress-run-output.txt:26:
+  C:\Repos\cypress-automation\cypress-run-output.txt:27:This error will not affect or change the exit code.
+  C:\Repos\cypress-automation\cypress-run-output.txt:54:      ÔêÜ should register a new user and redirect to Contact List
+  C:\Repos\cypress-automation\cypress-run-output.txt:55:      ÔêÜ should allow the newly registered user to log in immediately (5562ms)
+  C:\Repos\cypress-automation\cypress-run-output.txt:56:    Form Validation
+> C:\Repos\cypress-automation\cypress-run-output.txt:57:      1) should show an error when first name is missing
+> C:\Repos\cypress-automation\cypress-run-output.txt:58:      2) should show an error when last name is missing
+> C:\Repos\cypress-automation\cypress-run-output.txt:59:      3) should show an error when email is missing
+> C:\Repos\cypress-automation\cypress-run-output.txt:60:      4) should show an error when password is missing
+  C:\Repos\cypress-automation\cypress-run-output.txt:61:      ÔêÜ should show an error for an already-registered email (5952ms)
+  C:\Repos\cypress-automation\cypress-run-output.txt:62:    Navigation
+  C:\Repos\cypress-automation\cypress-run-output.txt:63:      ÔêÜ should navigate to Login page when Cancel is clicked
+  C:\Repos\cypress-automation\cypress-run-output.txt:67:  5 passing (2m)
+  C:\Repos\cypress-automation\cypress-run-output.txt:68:  4 failing
+  C:\Repos\cypress-automation\cypress-run-output.txt:69:
+> C:\Repos\cypress-automation\cypress-run-output.txt:70:  1) Sign Up
+  C:\Repos\cypress-automation\cypress-run-output.txt:71:       Form Validation
+> C:\Repos\cypress-automation\cypress-run-output.txt:72:         should show an error when first name is missing:
+  C:\Repos\cypress-automation\cypress-run-output.txt:73:     AssertionError: Timed out retrying after 10000ms: expected '<span#error>' to contain 'First Name is required'
+> C:\Repos\cypress-automation\cypress-run-output.txt:74:      at SignUpPage.assertErrorVisible (webpack://cypress-automation-suite/./cypress/support/page-objects/SignUpPage.js:61:43)
+  C:\Repos\cypress-automation\cypress-run-output.txt:75:      at Context.eval (webpack://cypress-automation-suite/./cypress/e2e/task1/01-signup.cy.js:56:17)
+  C:\Repos\cypress-automation\cypress-run-output.txt:76:
+> C:\Repos\cypress-automation\cypress-run-output.txt:77:  2) Sign Up
+  C:\Repos\cypress-automation\cypress-run-output.txt:78:       Form Validation
+> C:\Repos\cypress-automation\cypress-run-output.txt:79:         should show an error when last name is missing:
+  C:\Repos\cypress-automation\cypress-run-output.txt:80:     AssertionError: Timed out retrying after 10000ms: expected '<span#error>' to contain 'Last Name is required'
+> C:\Repos\cypress-automation\cypress-run-output.txt:81:      at SignUpPage.assertErrorVisible (webpack://cypress-automation-suite/./cypress/support/page-objects/SignUpPage.js:61:43)
+  C:\Repos\cypress-automation\cypress-run-output.txt:82:      at Context.eval (webpack://cypress-automation-suite/./cypress/e2e/task1/01-signup.cy.js:63:17)
+  C:\Repos\cypress-automation\cypress-run-output.txt:83:
+> C:\Repos\cypress-automation\cypress-run-output.txt:84:  3) Sign Up
+  C:\Repos\cypress-automation\cypress-run-output.txt:85:       Form Validation
+> C:\Repos\cypress-automation\cypress-run-output.txt:86:         should show an error when email is missing:
+  C:\Repos\cypress-automation\cypress-run-output.txt:87:     AssertionError: Timed out retrying after 10000ms: expected '<span#error>' to contain 'Email is required'
+> C:\Repos\cypress-automation\cypress-run-output.txt:88:      at SignUpPage.assertErrorVisible (webpack://cypress-automation-suite/./cypress/support/page-objects/SignUpPage.js:61:43)
+  C:\Repos\cypress-automation\cypress-run-output.txt:89:      at Context.eval (webpack://cypress-automation-suite/./cypress/e2e/task1/01-signup.cy.js:70:17)
+  C:\Repos\cypress-automation\cypress-run-output.txt:90:
+> C:\Repos\cypress-automation\cypress-run-output.txt:91:  4) Sign Up
+  C:\Repos\cypress-automation\cypress-run-output.txt:92:       Form Validation
+> C:\Repos\cypress-automation\cypress-run-output.txt:93:         should show an error when password is missing:
+  C:\Repos\cypress-automation\cypress-run-output.txt:94:     AssertionError: Timed out retrying after 10000ms: expected '<span#error>' to contain 'Password is required'
+> C:\Repos\cypress-automation\cypress-run-output.txt:95:      at SignUpPage.assertErrorVisible (webpack://cypress-automation-suite/./cypress/support/page-objects/SignUpPage.js:61:43)
+  C:\Repos\cypress-automation\cypress-run-output.txt:96:      at Context.eval (webpack://cypress-automation-suite/./cypress/e2e/task1/01-signup.cy.js:77:17)
+  C:\Repos\cypress-automation\cypress-run-output.txt:97:
+  C:\Repos\cypress-automation\cypress-run-output.txt:98:
+  C:\Repos\cypress-automation\cypress-run-output.txt:118:  (Screenshots)
+  C:\Repos\cypress-automation\cypress-run-output.txt:119:
+  C:\Repos\cypress-automation\cypress-run-output.txt:120:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\01-signup.cy.js\Sign Up --     (1280x720)
+> C:\Repos\cypress-automation\cypress-run-output.txt:121:      Form Validation -- should show an error when first name is missing (failed) (2)               
+  C:\Repos\cypress-automation\cypress-run-output.txt:122:     .png                                                                                           
+  C:\Repos\cypress-automation\cypress-run-output.txt:123:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\01-signup.cy.js\Sign Up --     (1280x720)
+> C:\Repos\cypress-automation\cypress-run-output.txt:124:      Form Validation -- should show an error when first name is missing (failed) (at               
+> C:\Repos\cypress-automation\cypress-run-output.txt:125:     tempt 2) (2).png                                                                               
+  C:\Repos\cypress-automation\cypress-run-output.txt:126:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\01-signup.cy.js\Sign Up --     (1280x720)
+> C:\Repos\cypress-automation\cypress-run-output.txt:127:      Form Validation -- should show an error when last name is missing (failed) (2).               
+  C:\Repos\cypress-automation\cypress-run-output.txt:128:     png                                                                                            
+  C:\Repos\cypress-automation\cypress-run-output.txt:129:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\01-signup.cy.js\Sign Up --     (1280x720)
+> C:\Repos\cypress-automation\cypress-run-output.txt:130:      Form Validation -- should show an error when last name is missing (failed) (att               
+> C:\Repos\cypress-automation\cypress-run-output.txt:131:     empt 2) (2).png                                                                                
+  C:\Repos\cypress-automation\cypress-run-output.txt:132:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\01-signup.cy.js\Sign Up --     (1280x720)
+> C:\Repos\cypress-automation\cypress-run-output.txt:133:      Form Validation -- should show an error when email is missing (failed) (2).png                
+  C:\Repos\cypress-automation\cypress-run-output.txt:134:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\01-signup.cy.js\Sign Up --     (1280x720)
+> C:\Repos\cypress-automation\cypress-run-output.txt:135:      Form Validation -- should show an error when email is missing (failed) (attempt               
+> C:\Repos\cypress-automation\cypress-run-output.txt:136:      2) (2).png                                                                                    
+  C:\Repos\cypress-automation\cypress-run-output.txt:137:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\01-signup.cy.js\Sign Up --     (1280x720)
+> C:\Repos\cypress-automation\cypress-run-output.txt:138:      Form Validation -- should show an error when password is missing (failed) (2).p               
+  C:\Repos\cypress-automation\cypress-run-output.txt:139:     ng                                                                                             
+  C:\Repos\cypress-automation\cypress-run-output.txt:140:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\01-signup.cy.js\Sign Up --     (1280x720)
+> C:\Repos\cypress-automation\cypress-run-output.txt:141:      Form Validation -- should show an error when password is missing (failed) (atte               
+> C:\Repos\cypress-automation\cypress-run-output.txt:142:     mpt 2) (2).png                                                                                 
+  C:\Repos\cypress-automation\cypress-run-output.txt:143:
+  C:\Repos\cypress-automation\cypress-run-output.txt:144:
+  C:\Repos\cypress-automation\cypress-run-output.txt:145:  (Video)
+  C:\Repos\cypress-automation\cypress-run-output.txt:190:  (Screenshots)
+  C:\Repos\cypress-automation\cypress-run-output.txt:191:
+  C:\Repos\cypress-automation\cypress-run-output.txt:192:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\02-login.cy.js\Login -- Lo     (1280x720)
+> C:\Repos\cypress-automation\cypress-run-output.txt:193:     gout Flow -- should not allow accessing contact list after logout (failed) (1).p               
+  C:\Repos\cypress-automation\cypress-run-output.txt:194:     ng                                                                                             
+  C:\Repos\cypress-automation\cypress-run-output.txt:195:
+  C:\Repos\cypress-automation\cypress-run-output.txt:196:
+  C:\Repos\cypress-automation\cypress-run-output.txt:293:
+  C:\Repos\cypress-automation\cypress-run-output.txt:294:  Delete Contact
+  C:\Repos\cypress-automation\cypress-run-output.txt:295:    Successful Deletion
+> C:\Repos\cypress-automation\cypress-run-output.txt:296:      1) should delete a contact and remove it from the list
+  C:\Repos\cypress-automation\cypress-run-output.txt:297:      ÔêÜ should redirect to Contact List after deletion
+  C:\Repos\cypress-automation\cypress-run-output.txt:298:    Deletion Cancelled
+  C:\Repos\cypress-automation\cypress-run-output.txt:299:      ÔêÜ should NOT delete contact when the confirm dialog is dismissed
+  C:\Repos\cypress-automation\cypress-run-output.txt:300:    Bulk Deletion Scenario
+> C:\Repos\cypress-automation\cypress-run-output.txt:301:      2) should handle deleting all contacts one by one
+  C:\Repos\cypress-automation\cypress-run-output.txt:302:
+  C:\Repos\cypress-automation\cypress-run-output.txt:303:
+  C:\Repos\cypress-automation\cypress-run-output.txt:304:  2 passing (1m)
+  C:\Repos\cypress-automation\cypress-run-output.txt:305:  2 failing
+  C:\Repos\cypress-automation\cypress-run-output.txt:306:
+> C:\Repos\cypress-automation\cypress-run-output.txt:307:  1) Delete Contact
+  C:\Repos\cypress-automation\cypress-run-output.txt:308:       Successful Deletion
+> C:\Repos\cypress-automation\cypress-run-output.txt:309:         should delete a contact and remove it from the list:
+  C:\Repos\cypress-automation\cypress-run-output.txt:310:     AssertionError: Timed out retrying after 10000ms: Expected to find element: `#myTable`, but never found it.
+> C:\Repos\cypress-automation\cypress-run-output.txt:311:      at ContactListPage.assertOnContactListPage (webpack://cypress-automation-suite/./cypress/support/page-objects/ContactListPage.js:52:22)
+> C:\Repos\cypress-automation\cypress-run-output.txt:312:      at Context.eval (webpack://cypress-automation-suite/./cypress/e2e/task1/05-delete-contact.cy.js:57:22)
+  C:\Repos\cypress-automation\cypress-run-output.txt:313:
+> C:\Repos\cypress-automation\cypress-run-output.txt:314:  2) Delete Contact
+  C:\Repos\cypress-automation\cypress-run-output.txt:315:       Bulk Deletion Scenario
+> C:\Repos\cypress-automation\cypress-run-output.txt:316:         should handle deleting all contacts one by one:
+  C:\Repos\cypress-automation\cypress-run-output.txt:317:     AssertionError: Timed out retrying after 10000ms: Expected to find element: `#myTable`, but never found it.
+> C:\Repos\cypress-automation\cypress-run-output.txt:318:      at ContactListPage.assertOnContactListPage (webpack://cypress-automation-suite/./cypress/support/page-objects/ContactListPage.js:52:22)
+> C:\Repos\cypress-automation\cypress-run-output.txt:319:      at eval (webpack://cypress-automation-suite/./cypress/e2e/task1/05-delete-contact.cy.js:99:24)
+> C:\Repos\cypress-automation\cypress-run-output.txt:320:      at baseTimes (https://thinking-tester-contact-list.herokuapp.com/__cypress/runner/cypress_runner.js:18970:23)
+  C:\Repos\cypress-automation\cypress-run-output.txt:321:      at lodash.times (https://thinking-tester-contact-list.herokuapp.com/__cypress/runner/cypress_runner.js:34238:20)
+  C:\Repos\cypress-automation\cypress-run-output.txt:322:      at Context.eval (webpack://cypress-automation-suite/./cypress/e2e/task1/05-delete-contact.cy.js:95:16)
+  C:\Repos\cypress-automation\cypress-run-output.txt:323:
+  C:\Repos\cypress-automation\cypress-run-output.txt:345:
+  C:\Repos\cypress-automation\cypress-run-output.txt:346:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\05-delete-contact.cy.js\De     (1280x720)
+  C:\Repos\cypress-automation\cypress-run-output.txt:347:     lete Contact -- Successful Deletion -- should delete a contact and remove it fro               
+> C:\Repos\cypress-automation\cypress-run-output.txt:348:     m the list (failed) (2).png                                                                    
+  C:\Repos\cypress-automation\cypress-run-output.txt:349:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\05-delete-contact.cy.js\De     (1280x720)
+  C:\Repos\cypress-automation\cypress-run-output.txt:350:     lete Contact -- Successful Deletion -- should delete a contact and remove it fro               
+> C:\Repos\cypress-automation\cypress-run-output.txt:351:     m the list (failed) (attempt 2) (2).png                                                        
+  C:\Repos\cypress-automation\cypress-run-output.txt:352:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\05-delete-contact.cy.js\De     (1280x720)
+  C:\Repos\cypress-automation\cypress-run-output.txt:353:     lete Contact -- Bulk Deletion Scenario -- should handle deleting all contacts on               
+> C:\Repos\cypress-automation\cypress-run-output.txt:354:     e by one (failed) (2).png                                                                      
+  C:\Repos\cypress-automation\cypress-run-output.txt:355:  -  C:\Repos\cypress-automation\cypress\screenshots\task1\05-delete-contact.cy.js\De     (1280x720)
+  C:\Repos\cypress-automation\cypress-run-output.txt:356:     lete Contact -- Bulk Deletion Scenario -- should handle deleting all contacts on               
+> C:\Repos\cypress-automation\cypress-run-output.txt:357:     e by one (failed) (attempt 2) (2).png                                                          
+  C:\Repos\cypress-automation\cypress-run-output.txt:358:
+  C:\Repos\cypress-automation\cypress-run-output.txt:359:
+  C:\Repos\cypress-automation\cypress-run-output.txt:360:  (Video)
